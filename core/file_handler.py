@@ -80,6 +80,7 @@ class FileHandler:
                 relative_path_str = str(file_path.relative_to(self.project_dir))
                 with open(file_path, 'r', encoding='utf-8') as f:
                     content = f.read()
+                relative_path_str = relative_path_str.replace('\\', '/')
                 self.loaded_files[relative_path_str] = {
                     'original_content': content,
                     'current_content': content
