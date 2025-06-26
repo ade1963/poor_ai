@@ -9918,6 +9918,1108 @@
         "execution_time_ms": 600055,
         "think": true
       }
+    ],
+    "ollama:mistral-small3.2:24b-instruct-2506-q4_K_M:false": [
+      {
+        "test_id": "math_problems_level1_001",
+        "score": 1.0,
+        "details": "Correct. Expected: 4, Got: 4",
+        "response": "{\n  \"answer\": 4\n}",
+        "timestamp": "2025-06-25T16:59:53.195274+00:00",
+        "execution_time_ms": 14162,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_002",
+        "score": 1.0,
+        "details": "Correct. Expected: 2.5, Got: 2.5",
+        "response": "```json\n{\n  \"answer\": 2.5\n}\n```",
+        "timestamp": "2025-06-25T17:00:01.440743+00:00",
+        "execution_time_ms": 8220,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_003",
+        "score": 1.0,
+        "details": "Correct. Expected: 15, Got: 15",
+        "response": "{\n  \"answer\": 15\n}",
+        "timestamp": "2025-06-25T17:00:07.303965+00:00",
+        "execution_time_ms": 5829,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_004",
+        "score": 1.0,
+        "details": "Correct. Expected: 5, Got: 5",
+        "response": "```json\n{\n  \"answer\": 5\n}\n```",
+        "timestamp": "2025-06-25T17:00:14.586416+00:00",
+        "execution_time_ms": 7248,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_005",
+        "score": 1.0,
+        "details": "Correct. Expected: 19, Got: 19",
+        "response": "```json\n{\n  \"answer\": 19\n}\n```",
+        "timestamp": "2025-06-25T17:00:22.473792+00:00",
+        "execution_time_ms": 7853,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_006",
+        "score": 1.0,
+        "details": "Correct. Expected: 3, Got: 3",
+        "response": "```json\n{\n  \"answer\": 3\n}\n```",
+        "timestamp": "2025-06-25T17:00:29.758037+00:00",
+        "execution_time_ms": 7249,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_007",
+        "score": 1.0,
+        "details": "Correct. Expected: 24, Got: 24",
+        "response": "{\n  \"answer\": 24\n}",
+        "timestamp": "2025-06-25T17:00:35.731611+00:00",
+        "execution_time_ms": 5937,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_008",
+        "score": 1.0,
+        "details": "Correct. Expected: 8, Got: 8",
+        "response": "{\n  \"answer\": 8\n}",
+        "timestamp": "2025-06-25T17:00:41.252960+00:00",
+        "execution_time_ms": 5487,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_009",
+        "score": 1.0,
+        "details": "Correct. Expected: 12, Got: 12",
+        "response": "{\n  \"answer\": 12\n}",
+        "timestamp": "2025-06-25T17:00:47.175669+00:00",
+        "execution_time_ms": 5884,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_010",
+        "score": 1.0,
+        "details": "Correct. Expected: 4, Got: 4",
+        "response": "{\n  \"answer\": 4\n}",
+        "timestamp": "2025-06-25T17:00:52.769373+00:00",
+        "execution_time_ms": 5562,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_011",
+        "score": 1.0,
+        "details": "Correct. Expected: 14, Got: 14",
+        "response": "```json\n{\n  \"answer\": 14\n}\n```",
+        "timestamp": "2025-06-25T17:01:00.491646+00:00",
+        "execution_time_ms": 7682,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_012",
+        "score": 1.0,
+        "details": "Correct. Expected: 7, Got: 7",
+        "response": "```json\n{\n  \"answer\": 7\n}\n```",
+        "timestamp": "2025-06-25T17:01:07.852379+00:00",
+        "execution_time_ms": 7328,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level2_001",
+        "score": 1.0,
+        "details": "Correct. Expected: 16, Got: 16",
+        "response": "```json\n{\n  \"answer\": 16\n}\n```",
+        "timestamp": "2025-06-25T17:01:16.207567+00:00",
+        "execution_time_ms": 8319,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_001",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-25T17:01:30.653478+00:00",
+        "execution_time_ms": 14404,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_002",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('positive')",
+        "response": "[\"positive\", \"positive\", \"positive\"]",
+        "timestamp": "2025-06-25T17:01:39.654660+00:00",
+        "execution_time_ms": 8968,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_003",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('negative')\nItem 3: Correct ('negative')",
+        "response": "[\"negative\", \"negative\", \"negative\"]",
+        "timestamp": "2025-06-25T17:01:47.607385+00:00",
+        "execution_time_ms": 7919,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_004",
+        "score": 0.3333333333333333,
+        "details": "Correctly identified 1 out of 3 sentiments. Details:\nItem 1: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 2: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 3: Correct ('neutral')",
+        "response": "[\"negative\", \"negative\", \"neutral\"]",
+        "timestamp": "2025-06-25T17:01:56.380449+00:00",
+        "execution_time_ms": 8740,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_005",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "[\"positive\", \"negative\", \"neutral\"]",
+        "timestamp": "2025-06-25T17:02:06.319761+00:00",
+        "execution_time_ms": 9905,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_006",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('positive')",
+        "response": "[\"positive\", \"positive\", \"positive\"]",
+        "timestamp": "2025-06-25T17:02:14.399847+00:00",
+        "execution_time_ms": 8008,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_007",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('negative')\nItem 3: Correct ('negative')",
+        "response": "[\"negative\", \"negative\", \"negative\"]",
+        "timestamp": "2025-06-25T17:02:22.654632+00:00",
+        "execution_time_ms": 8204,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_008",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('neutral')\nItem 3: Correct ('neutral')",
+        "response": "[\"neutral\", \"neutral\", \"neutral\"]",
+        "timestamp": "2025-06-25T17:02:31.407397+00:00",
+        "execution_time_ms": 8721,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_009",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-25T17:02:43.119182+00:00",
+        "execution_time_ms": 11679,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_010",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('positive')",
+        "response": "[\"positive\", \"positive\", \"positive\"]",
+        "timestamp": "2025-06-25T17:02:51.739195+00:00",
+        "execution_time_ms": 8582,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level2_001",
+        "score": 0.6666666666666666,
+        "details": "Correctly identified 2 out of 3 sentiments. Details:\nItem 1: Incorrect. Expected: 'positive', Got: 'neutral'\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"neutral\",\n  \"negative\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-25T17:03:05.590460+00:00",
+        "execution_time_ms": 13818,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_001",
+        "score": 1.0,
+        "details": "Function 'factorial': Passed 3/3 test cases.\nTest Case 1 (Input: 5): PASS\nTest Case 2 (Input: 0): PASS\nTest Case 3 (Input: 1): PASS",
+        "response": "```python\ndef factorial(n):\n    \"\"\"\n    Calculate the factorial of a non-negative integer.\n\n    Parameters:\n    n (int): A non-negative integer\n\n    Returns:\n    int: The factorial of the given integer\n\n    Raises:\n    ValueError: If the input is a negative integer\n    \"\"\"\n    # Check if the input is a negative integer\n    if n < 0:\n        raise ValueError(\"Factorial is not defined for negative integers\")\n\n    # Initialize the result to 1\n    result = 1\n\n    # Calculate the factorial\n    for i in range(1, n + 1):\n        result *= i\n\n    return result\n```",
+        "timestamp": "2025-06-25T17:04:14.305000+00:00",
+        "execution_time_ms": 68666,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_002",
+        "score": 1.0,
+        "details": "Function 'add_numbers': Passed 3/3 test cases.\nTest Case 1 (Input: [2, 3]): PASS\nTest Case 2 (Input: [-1, 1]): PASS\nTest Case 3 (Input: [0, 0]): PASS",
+        "response": "```python\ndef add_numbers(a, b):\n    \"\"\"\n    Adds two numbers and returns the result.\n\n    Parameters:\n    a (int or float): The first number to add.\n    b (int or float): The second number to add.\n\n    Returns:\n    int or float: The sum of the two input numbers.\n    \"\"\"\n    # Add the two numbers\n    result = a + b\n\n    # Return the result\n    return result\n```",
+        "timestamp": "2025-06-25T17:05:00.900780+00:00",
+        "execution_time_ms": 46557,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_003",
+        "score": 1.0,
+        "details": "Function 'is_even': Passed 3/3 test cases.\nTest Case 1 (Input: 4): PASS\nTest Case 2 (Input: 7): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef is_even(number):\n    \"\"\"\n    Check if a number is even.\n\n    Parameters:\n    number (int): The number to check.\n\n    Returns:\n    bool: True if the number is even, False otherwise.\n    \"\"\"\n    # Check if the number modulo 2 equals 0\n    if number % 2 == 0:\n        return True\n    else:\n        return False\n```",
+        "timestamp": "2025-06-25T17:05:44.271316+00:00",
+        "execution_time_ms": 43336,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_004",
+        "score": 1.0,
+        "details": "Function 'square_number': Passed 3/3 test cases.\nTest Case 1 (Input: 3): PASS\nTest Case 2 (Input: -2): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef square_number(number):\n    \"\"\"\n    Returns the square of a given number.\n\n    Parameters:\n    number (int or float): The number to be squared.\n\n    Returns:\n    int or float: The square of the input number.\n    \"\"\"\n    # Calculate the square of the input number\n    result = number ** 2\n    return result\n```",
+        "timestamp": "2025-06-25T17:06:23.183300+00:00",
+        "execution_time_ms": 38877,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_005",
+        "score": 0.0,
+        "details": "Function 'max_of_two' not found in the executed code.",
+        "response": "```python\ndef find_max(a, b):\n    \"\"\"\n    Returns the maximum of two numbers.\n\n    Parameters:\n    a (int or float): The first number.\n    b (int or float): The second number.\n\n    Returns:\n    int or float: The maximum of the two numbers.\n    \"\"\"\n    # Compare the two numbers and return the larger one\n    if a > b:\n        return a\n    else:\n        return b\n```",
+        "timestamp": "2025-06-25T17:07:09.697516+00:00",
+        "execution_time_ms": 46482,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_006",
+        "score": 0.0,
+        "details": "Function 'is_empty_string' not found in the executed code.",
+        "response": "```python\ndef is_string_empty(input_string):\n    \"\"\"\n    Check if a given string is empty.\n\n    Parameters:\n    input_string (str): The string to be checked.\n\n    Returns:\n    bool: True if the string is empty, False otherwise.\n    \"\"\"\n    # Check if the input string is empty\n    if not input_string:\n        return True\n    else:\n        return False\n```",
+        "timestamp": "2025-06-25T17:07:51.703238+00:00",
+        "execution_time_ms": 41971,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_007",
+        "score": 0.0,
+        "details": "Function 'string_length' not found in the executed code.",
+        "response": "```python\ndef count_string_length(input_string):\n    \"\"\"\n    Counts the length of a given string.\n\n    Parameters:\n    input_string (str): The string whose length is to be counted.\n\n    Returns:\n    int: The length of the input string.\n    \"\"\"\n    # Initialize a counter variable\n    length = 0\n\n    # Iterate over each character in the string\n    for char in input_string:\n        length += 1\n\n    # Return the total length\n    return length\n```",
+        "timestamp": "2025-06-25T17:08:43.833149+00:00",
+        "execution_time_ms": 52087,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_008",
+        "score": 0.0,
+        "details": "Function 'to_uppercase' not found in the executed code.",
+        "response": "```python\ndef convert_to_uppercase(input_string):\n    \"\"\"\n    Converts a given string to uppercase.\n\n    Parameters:\n    input_string (str): The string to be converted to uppercase.\n\n    Returns:\n    str: The uppercase version of the input string.\n    \"\"\"\n    # Check if the input is a string\n    if not isinstance(input_string, str):\n        raise TypeError(\"Input must be a string\")\n\n    # Convert the string to uppercase\n    uppercase_string = input_string.upper()\n\n    return uppercase_string\n```",
+        "timestamp": "2025-06-25T17:09:37.371867+00:00",
+        "execution_time_ms": 53502,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_009",
+        "score": 1.0,
+        "details": "Function 'absolute_value': Passed 3/3 test cases.\nTest Case 1 (Input: -5): PASS\nTest Case 2 (Input: 3): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef absolute_value(number):\n    \"\"\"\n    Returns the absolute value of a number.\n\n    Parameters:\n    number (int or float): The number to find the absolute value of.\n\n    Returns:\n    int or float: The absolute value of the input number.\n    \"\"\"\n    # Check if the number is negative\n    if number < 0:\n        # Return the positive counterpart of the number\n        return -number\n    # Return the number as is if it's positive or zero\n    return number\n```",
+        "timestamp": "2025-06-25T17:10:30.352884+00:00",
+        "execution_time_ms": 52948,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_010",
+        "score": 1.0,
+        "details": "Function 'is_positive': Passed 3/3 test cases.\nTest Case 1 (Input: 5): PASS\nTest Case 2 (Input: -3): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef is_positive(number):\n    \"\"\"\n    Check if a number is positive.\n\n    Parameters:\n    number (int or float): The number to be checked.\n\n    Returns:\n    bool: True if the number is positive, False otherwise.\n    \"\"\"\n    # Check if the number is greater than zero\n    return number > 0\n```",
+        "timestamp": "2025-06-25T17:11:07.925138+00:00",
+        "execution_time_ms": 37537,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_001",
+        "score": 0.0,
+        "details": "Function 'sum_even_numbers' not found in the executed code.",
+        "response": "```python\ndef sum_of_evens(numbers):\n    \"\"\"\n    Calculate the sum of all even numbers in a given list.\n\n    Args:\n        numbers (list): A list of integers.\n\n    Returns:\n        int: The sum of all even numbers in the list.\n    \"\"\"\n    # Initialize sum to 0\n    sum_evens = 0\n\n    # Iterate through each number in the list\n    for num in numbers:\n        # Check if the number is even\n        if num % 2 == 0:\n            # Add the even number to the sum\n            sum_evens += num\n\n    return sum_evens\n```",
+        "timestamp": "2025-06-25T17:12:15.283270+00:00",
+        "execution_time_ms": 67323,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_002",
+        "score": 1.0,
+        "details": "Function 'reverse_string': Passed 3/3 test cases.\nTest Case 1 (Input: hello): PASS\nTest Case 2 (Input: ): PASS\nTest Case 3 (Input: Python): PASS",
+        "response": "```python\ndef reverse_string(input_string):\n    \"\"\"\n    Reverses the input string.\n\n    Parameters:\n    input_string (str): The string to be reversed.\n\n    Returns:\n    str: The reversed string.\n    \"\"\"\n    # Initialize an empty string to store the reversed string\n    reversed_str = \"\"\n\n    # Iterate over the input string from the end to the beginning\n    for i in range(len(input_string) - 1, -1, -1):\n        reversed_str += input_string[i]\n\n    return reversed_str\n```",
+        "timestamp": "2025-06-25T17:13:10.019379+00:00",
+        "execution_time_ms": 54697,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_003",
+        "score": 1.0,
+        "details": "Function 'is_palindrome': Passed 3/3 test cases.\nTest Case 1 (Input: radar): PASS\nTest Case 2 (Input: hello): PASS\nTest Case 3 (Input: ): PASS",
+        "response": "```python\ndef is_palindrome(input_string):\n    \"\"\"\n    Check if a given string is a palindrome.\n\n    A palindrome is a word, phrase, number, or other sequence of characters that reads the same forward and backward (ignoring spaces, punctuation, and capitalization).\n\n    Parameters:\n    input_string (str): The string to be checked.\n\n    Returns:\n    bool: True if the input string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove all non-alphanumeric characters and convert to lowercase\n    cleaned_string = ''.join(char.lower() for char in input_string if char.isalnum())\n\n    # Compare the cleaned string with its reverse\n    return cleaned_string == cleaned_string[::-1]\n```",
+        "timestamp": "2025-06-25T17:14:24.824792+00:00",
+        "execution_time_ms": 74764,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_007",
+        "score": 1.0,
+        "details": "Function 'longest_word_length': Passed 3/3 test cases.\nTest Case 1 (Input: hello world python): PASS\nTest Case 2 (Input: ): PASS\nTest Case 3 (Input: test): PASS",
+        "response": "```python\ndef longest_word_length(input_string):\n    \"\"\"\n    Finds the length of the longest word in a given string.\n\n    Parameters:\n    input_string (str): The string to be analyzed.\n\n    Returns:\n    int: The length of the longest word in the string.\n    \"\"\"\n    # Split the string into words using whitespace as the delimiter\n    words = input_string.split()\n\n    # Initialize a variable to store the length of the longest word\n    max_length = 0\n\n    # Iterate over each word in the list of words\n    for word in words:\n        # Update max_length if the current word's length is greater\n        if len(word) > max_length:\n            max_length = len(word)\n\n    return max_length\n```",
+        "timestamp": "2025-06-25T17:15:41.698462+00:00",
+        "execution_time_ms": 76831,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_008",
+        "score": 1.0,
+        "details": "Function 'are_anagrams': Passed 3/3 test cases.\nTest Case 1 (Input: ['listen', 'silent']): PASS\nTest Case 2 (Input: ['hello', 'world']): PASS\nTest Case 3 (Input: ['', '']): PASS",
+        "response": "```python\ndef are_anagrams(str1, str2):\n    \"\"\"\n    Check if two strings are anagrams.\n\n    An anagram is a word or phrase formed by rearranging the letters of a different word or phrase,\n    typically using all the original letters exactly once.\n\n    Parameters:\n    str1 (str): The first string to compare.\n    str2 (str): The second string to compare.\n\n    Returns:\n    bool: True if the strings are anagrams, False otherwise.\n    \"\"\"\n\n    # Remove spaces and convert to lowercase to ensure case insensitivity\n    str1 = str1.replace(\" \", \"\").lower()\n    str2 = str2.replace(\" \", \"\").lower()\n\n    # If the lengths are different, they can't be anagrams\n    if len(str1) != len(str2):\n        return False\n\n    # Sort the strings and compare\n    return sorted(str1) == sorted(str2)\n```",
+        "timestamp": "2025-06-25T17:17:15.724510+00:00",
+        "execution_time_ms": 93993,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_003",
+        "score": 1.0,
+        "details": "Function 'merge_sorted_lists': Passed 3/3 test cases.\nTest Case 1 (Input: [[1, 3, 5], [2, 4, 6]]): PASS\nTest Case 2 (Input: [[], [1, 2]]): PASS\nTest Case 3 (Input: [[], []]): PASS",
+        "response": "```python\ndef merge_sorted_lists(list1, list2):\n    \"\"\"\n    Merge two sorted lists into a single sorted list.\n\n    Parameters:\n    list1 (list): First sorted list.\n    list2 (list): Second sorted list.\n\n    Returns:\n    list: A new sorted list containing all elements from both input lists.\n    \"\"\"\n    merged_list = []\n    i = j = 0\n\n    # Traverse both lists and append the smaller element to the merged list\n    while i < len(list1) and j < len(list2):\n        if list1[i] < list2[j]:\n            merged_list.append(list1[i])\n            i += 1\n        else:\n            merged_list.append(list2[j])\n            j += 1\n\n    # Append any remaining elements from list1\n    while i < len(list1):\n        merged_list.append(list1[i])\n        i += 1\n\n    # Append any remaining elements from list2\n    while j < len(list2):\n        merged_list.append(list2[j])\n        j += 1\n\n    return merged_list\n```",
+        "timestamp": "2025-06-25T17:19:04.210805+00:00",
+        "execution_time_ms": 108445,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_004",
+        "score": 1.0,
+        "details": "Function 'is_prime': Passed 3/3 test cases.\nTest Case 1 (Input: 17): PASS\nTest Case 2 (Input: 4): PASS\nTest Case 3 (Input: 1): PASS",
+        "response": "```python\ndef is_prime(n):\n    \"\"\"\n    Check if a number is prime.\n\n    Parameters:\n    n (int): The number to check.\n\n    Returns:\n    bool: True if the number is prime, False otherwise.\n    \"\"\"\n    # Handle edge cases\n    if n <= 1:\n        return False\n    if n <= 3:\n        return True\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n\n    # Check for factors up to the square root of n\n    i = 5\n    w = 2\n    while i * i <= n:\n        if n % i == 0:\n            return False\n        i += w\n        w = 6 - w  # Alternate between 2 and 4 for efficiency\n\n    return True\n```",
+        "timestamp": "2025-06-25T17:20:28.603814+00:00",
+        "execution_time_ms": 84356,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_006",
+        "score": 1.0,
+        "details": "Function 'rotate_list': Passed 3/3 test cases.\nTest Case 1 (Input: [[1, 2, 3, 4, 5], 2]): PASS\nTest Case 2 (Input: [[1], 1]): PASS\nTest Case 3 (Input: [[], 3]): PASS",
+        "response": "```python\ndef rotate_list(lst, k):\n    \"\"\"\n    Rotates a list by k positions to the right.\n\n    Parameters:\n    lst (list): The list to be rotated.\n    k (int): The number of positions to rotate the list.\n\n    Returns:\n    list: The rotated list.\n    \"\"\"\n    if not lst:  # If the list is empty, return it as is\n        return lst\n\n    k = k % len(lst)  # Handle cases where k is larger than the list length\n\n    # Rotate the list by slicing\n    return lst[-k:] + lst[:-k]\n```",
+        "timestamp": "2025-06-25T17:21:32.641527+00:00",
+        "execution_time_ms": 64002,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_008",
+        "score": 1.0,
+        "details": "Function 'roman_to_int': Passed 3/3 test cases.\nTest Case 1 (Input: III): PASS\nTest Case 2 (Input: IV): PASS\nTest Case 3 (Input: MCMXCIV): PASS",
+        "response": "```python\ndef roman_to_int(s: str) -> int:\n    \"\"\"\n    Convert a Roman numeral to an integer.\n\n    Args:\n        s (str): The Roman numeral to convert.\n\n    Returns:\n        int: The integer value of the Roman numeral.\n    \"\"\"\n    # Dictionary to map Roman numeral characters to their integer values\n    roman_to_value = {\n        'I': 1,\n        'V': 5,\n        'X': 10,\n        'L': 50,\n        'C': 100,\n        'D': 500,\n        'M': 1000\n    }\n\n    total = 0\n    prev_value = 0\n\n    # Iterate over the Roman numeral string from right to left\n    for char in reversed(s):\n        value = roman_to_value[char]\n        # If the current value is less than the previous value, subtract it from the total\n        if value < prev_value:\n            total -= value\n        else:\n            total += value\n        prev_value = value\n\n    return total\n```",
+        "timestamp": "2025-06-25T17:23:20.226159+00:00",
+        "execution_time_ms": 107541,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_010",
+        "score": 1.0,
+        "details": "Function 'is_valid_number': Passed 3/3 test cases.\nTest Case 1 (Input: 123): PASS\nTest Case 2 (Input: -12.34): PASS\nTest Case 3 (Input: abc): PASS",
+        "response": "```python\ndef is_valid_number(s: str) -> bool:\n    \"\"\"\n    Check if a string is a valid number.\n\n    Args:\n        s (str): The string to be checked.\n\n    Returns:\n        bool: True if the string is a valid number, False otherwise.\n    \"\"\"\n    # Check if the string is empty\n    if not s:\n        return False\n\n    # Check for optional sign\n    if s[0] in '+-':\n        s = s[1:]\n\n    # Check if the string is empty after sign check\n    if not s:\n        return False\n\n    # Check for digits, decimal point, and exponent\n    has_digit = False\n    has_decimal = False\n    has_exponent = False\n\n    for i, char in enumerate(s):\n        if char.isdigit():\n            has_digit = True\n        elif char == '.':\n            if has_decimal or has_exponent:\n                return False\n            has_decimal = True\n        elif char.lower() in 'e':\n            if has_exponent or not has_digit:\n                return False\n            has_exponent = True\n            # Check the remaining characters after exponent\n            if i == len(s) - 1:\n                return False\n            # Check for optional sign after exponent\n            if s[i+1] in '+-':\n                if i == len(s) - 2:\n                    return False\n                # Check the remaining characters after sign\n                for c in s[i+2:]:\n                    if not c.isdigit():\n                        return False\n            else:\n                # Check the remaining characters after exponent\n                for c in s[i+1:]:\n                    if not c.isdigit():\n                        return False\n        else:\n            return False\n\n    return has_digit\n```",
+        "timestamp": "2025-06-25T17:26:14.152025+00:00",
+        "execution_time_ms": 173886,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level4_001",
+        "score": 0.3333333333333333,
+        "details": "Function 'longest_palindromic_substring': Passed 1/3 test cases.\nTest Case 1 (Input: babad): EXECUTION ERROR - name 'expand_around_center' is not defined\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 137, in evaluate\n    actual_output = target_function(input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'expand_around_center' is not defined\nTest Case 2 (Input: cbbd): EXECUTION ERROR - name 'expand_around_center' is not defined\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 137, in evaluate\n    actual_output = target_function(input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'expand_around_center' is not defined\nTest Case 3 (Input: ): PASS",
+        "response": "```python\ndef longest_palindromic_substring(s: str) -> str:\n    \"\"\"\n    Finds the longest palindromic substring in a given string.\n\n    A palindrome is a string that reads the same backward as forward.\n\n    Args:\n        s (str): The input string to search for the longest palindromic substring.\n\n    Returns:\n        str: The longest palindromic substring found in the input string.\n             If the input string is empty, returns an empty string.\n    \"\"\"\n    if not s:\n        return \"\"\n\n    start = 0\n    end = 0\n\n    for i in range(len(s)):\n        len1 = expand_around_center(s, i, i)  # Odd length\n        len2 = expand_around_center(s, i, i + 1)  # Even length\n        max_len = max(len1, len2)\n        if max_len > end - start:\n            start = i - (max_len - 1) // 2\n            end = i + max_len // 2\n\n    return s[start:end + 1]\n\ndef expand_around_center(s: str, left: int, right: int) -> int:\n    \"\"\"\n    Expands around the center of a potential palindrome to find the longest palindrome.\n\n    Args:\n        s (str): The input string.\n        left (int): The left index of the center.\n        right (int): The right index of the center.\n\n    Returns:\n        int: The length of the longest palindrome found.\n    \"\"\"\n    while left >= 0 and right < len(s) and s[left] == s[right]:\n        left -= 1\n        right += 1\n    return right - left - 1\n```",
+        "timestamp": "2025-06-25T17:29:06.247980+00:00",
+        "execution_time_ms": 172047,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_001",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-25T17:29:45.860656+00:00",
+        "execution_time_ms": 39573,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_002",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('neutral')\nItem 3: Correct ('positive')\nItem 4: Correct ('neutral')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"negative\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-25T17:30:12.207564+00:00",
+        "execution_time_ms": 26306,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_003",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('positive')\nItem 3: Incorrect. Expected: 'negative', Got: 'neutral'\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"neutral\",\n  \"positive\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-25T17:30:39.460574+00:00",
+        "execution_time_ms": 27217,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_004",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('neutral')\nItem 4: Correct ('negative')\nItem 5: Correct ('negative')",
+        "response": "[\n  \"positive\",\n  \"positive\",\n  \"neutral\",\n  \"negative\",\n  \"negative\"\n]",
+        "timestamp": "2025-06-25T17:31:09.465773+00:00",
+        "execution_time_ms": 29970,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_005",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('positive')\nItem 3: Correct ('negative')\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"negative\",\n  \"positive\",\n  \"negative\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-25T17:31:36.244159+00:00",
+        "execution_time_ms": 26741,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_006",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 2: Correct ('positive')\nItem 3: Correct ('negative')\nItem 4: Correct ('positive')\nItem 5: Correct ('negative')",
+        "response": "[\n  \"negative\",\n  \"positive\",\n  \"negative\",\n  \"positive\",\n  \"negative\"\n]",
+        "timestamp": "2025-06-25T17:32:05.288421+00:00",
+        "execution_time_ms": 28996,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_007",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Incorrect. Expected: 'positive', Got: 'neutral'\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-25T17:32:32.855993+00:00",
+        "execution_time_ms": 27535,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_008",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 3: Correct ('positive')\nItem 4: Correct ('neutral')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"negative\",\n  \"negative\",\n  \"positive\",\n  \"neutral\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-25T17:32:57.391487+00:00",
+        "execution_time_ms": 24502,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_009",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('neutral')\nItem 3: Correct ('neutral')\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"neutral\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-25T17:33:35.425276+00:00",
+        "execution_time_ms": 37986,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_010",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('positive')\nItem 3: Incorrect. Expected: 'negative', Got: 'neutral'\nItem 4: Correct ('neutral')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"neutral\",\n  \"positive\",\n  \"neutral\",\n  \"neutral\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-25T17:34:02.332727+00:00",
+        "execution_time_ms": 26863,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_001",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Incorrect. Expected: 'negative', Got: 'neutral'\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-25T17:34:41.762607+00:00",
+        "execution_time_ms": 39389,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_002",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('positive')\nItem 3: Correct ('neutral')\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"negative\",\n  \"positive\",\n  \"neutral\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-25T17:35:21.781308+00:00",
+        "execution_time_ms": 39983,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_003",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('negative')\nItem 3: Correct ('positive')\nItem 4: Correct ('positive')\nItem 5: Correct ('negative')",
+        "response": "[\n  \"neutral\",\n  \"negative\",\n  \"positive\",\n  \"positive\",\n  \"negative\"\n]",
+        "timestamp": "2025-06-25T17:36:05.503157+00:00",
+        "execution_time_ms": 43674,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_004",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('neutral')\nItem 3: Incorrect. Expected: 'negative', Got: 'neutral'\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"positive\",\n  \"neutral\",\n  \"neutral\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-25T17:36:42.757753+00:00",
+        "execution_time_ms": 37217,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_005",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('positive')\nItem 3: Correct ('neutral')\nItem 4: Correct ('neutral')\nItem 5: Correct ('negative')",
+        "response": "[\n  \"negative\",\n  \"positive\",\n  \"neutral\",\n  \"neutral\",\n  \"negative\"\n]",
+        "timestamp": "2025-06-25T17:37:21.536956+00:00",
+        "execution_time_ms": 38737,
+        "think": false
+      },
+      {
+        "test_id": "diff_generation_level1_001",
+        "score": 1.0,
+        "details": "Correctly matched 3/3 lines.\n",
+        "response": "--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n Hello, world!\n-This is a test.\n+This is a modified test.",
+        "timestamp": "2025-06-25T17:37:51.074600+00:00",
+        "execution_time_ms": 29485,
+        "think": false
+      }
+    ],
+    "ollama:mistral-small3.2:24b-instruct-2506-q8_0:false": [
+      {
+        "test_id": "math_problems_level1_001",
+        "score": 1.0,
+        "details": "Correct. Expected: 4, Got: 4",
+        "response": "```json\n{\n  \"answer\": 4\n}\n```",
+        "timestamp": "2025-06-26T03:49:33.315225+00:00",
+        "execution_time_ms": 18931,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_002",
+        "score": 1.0,
+        "details": "Correct. Expected: 2.5, Got: 2.5",
+        "response": "```json\n{\n  \"answer\": 2.5\n}\n```",
+        "timestamp": "2025-06-26T03:49:46.444538+00:00",
+        "execution_time_ms": 13111,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_003",
+        "score": 1.0,
+        "details": "Correct. Expected: 15, Got: 15",
+        "response": "```json\n{\n  \"answer\": 15\n}\n```",
+        "timestamp": "2025-06-26T03:49:57.884588+00:00",
+        "execution_time_ms": 11408,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_004",
+        "score": 1.0,
+        "details": "Correct. Expected: 5, Got: 5",
+        "response": "```json\n{\n  \"answer\": 5\n}\n```",
+        "timestamp": "2025-06-26T03:50:09.012710+00:00",
+        "execution_time_ms": 11094,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_005",
+        "score": 1.0,
+        "details": "Correct. Expected: 19, Got: 19",
+        "response": "```json\n{\n  \"answer\": 19\n}\n```",
+        "timestamp": "2025-06-26T03:50:21.219633+00:00",
+        "execution_time_ms": 12172,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_006",
+        "score": 1.0,
+        "details": "Correct. Expected: 3, Got: 3",
+        "response": "```json\n{\n  \"answer\": 3\n}\n```",
+        "timestamp": "2025-06-26T03:50:32.129416+00:00",
+        "execution_time_ms": 10873,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_007",
+        "score": 1.0,
+        "details": "Correct. Expected: 24, Got: 24",
+        "response": "```json\n{\n  \"answer\": 24\n}\n```",
+        "timestamp": "2025-06-26T03:50:43.535381+00:00",
+        "execution_time_ms": 11371,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_008",
+        "score": 1.0,
+        "details": "Correct. Expected: 8, Got: 8",
+        "response": "```json\n{\n  \"answer\": 8\n}\n```",
+        "timestamp": "2025-06-26T03:50:54.873092+00:00",
+        "execution_time_ms": 11293,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_009",
+        "score": 1.0,
+        "details": "Correct. Expected: 12, Got: 12",
+        "response": "```json\n{\n  \"answer\": 12\n}\n```",
+        "timestamp": "2025-06-26T03:51:06.294093+00:00",
+        "execution_time_ms": 11373,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_010",
+        "score": 1.0,
+        "details": "Correct. Expected: 4, Got: 4",
+        "response": "```json\n{\n  \"answer\": 4\n}\n```",
+        "timestamp": "2025-06-26T03:51:17.716412+00:00",
+        "execution_time_ms": 11387,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_011",
+        "score": 1.0,
+        "details": "Correct. Expected: 14, Got: 14",
+        "response": "```json\n{\n  \"answer\": 14\n}\n```",
+        "timestamp": "2025-06-26T03:51:29.224715+00:00",
+        "execution_time_ms": 11466,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level1_012",
+        "score": 1.0,
+        "details": "Correct. Expected: 7, Got: 7",
+        "response": "```json\n{\n  \"answer\": 7\n}\n```",
+        "timestamp": "2025-06-26T03:51:40.630535+00:00",
+        "execution_time_ms": 11374,
+        "think": false
+      },
+      {
+        "test_id": "math_problems_level2_001",
+        "score": 1.0,
+        "details": "Correct. Expected: 16, Got: 16",
+        "response": "```json\n{\n  \"answer\": 16\n}\n```",
+        "timestamp": "2025-06-26T03:51:53.071477+00:00",
+        "execution_time_ms": 12406,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_001",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T03:52:09.750384+00:00",
+        "execution_time_ms": 16634,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_002",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('positive')",
+        "response": "[\n  \"positive\",\n  \"positive\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T03:52:24.301470+00:00",
+        "execution_time_ms": 14506,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_003",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('negative')\nItem 3: Correct ('negative')",
+        "response": "[\"negative\", \"negative\", \"negative\"]",
+        "timestamp": "2025-06-26T03:52:34.524243+00:00",
+        "execution_time_ms": 10187,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_004",
+        "score": 0.3333333333333333,
+        "details": "Correctly identified 1 out of 3 sentiments. Details:\nItem 1: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 2: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"negative\",\n  \"negative\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T03:52:49.016236+00:00",
+        "execution_time_ms": 14419,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_005",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T03:53:04.275722+00:00",
+        "execution_time_ms": 15200,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_006",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('positive')",
+        "response": "[\"positive\", \"positive\", \"positive\"]",
+        "timestamp": "2025-06-26T03:53:14.197112+00:00",
+        "execution_time_ms": 9873,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_007",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('negative')\nItem 3: Correct ('negative')",
+        "response": "[\"negative\", \"negative\", \"negative\"]",
+        "timestamp": "2025-06-26T03:53:24.024034+00:00",
+        "execution_time_ms": 9783,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_008",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('neutral')\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"neutral\",\n  \"neutral\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T03:53:38.532907+00:00",
+        "execution_time_ms": 14464,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_009",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T03:53:53.067835+00:00",
+        "execution_time_ms": 14497,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level1_010",
+        "score": 1.0,
+        "details": "Correctly identified 3 out of 3 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('positive')",
+        "response": "[\"positive\", \"positive\", \"positive\"]",
+        "timestamp": "2025-06-26T03:54:03.631163+00:00",
+        "execution_time_ms": 10515,
+        "think": false
+      },
+      {
+        "test_id": "sentiment_analysis_level2_001",
+        "score": 0.6666666666666666,
+        "details": "Correctly identified 2 out of 3 sentiments. Details:\nItem 1: Incorrect. Expected: 'positive', Got: 'mixed'\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')",
+        "response": "```json\n[\"mixed\", \"negative\", \"neutral\"]\n```",
+        "timestamp": "2025-06-26T03:54:20.309060+00:00",
+        "execution_time_ms": 16647,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_001",
+        "score": 1.0,
+        "details": "Function 'factorial': Passed 3/3 test cases.\nTest Case 1 (Input: 5): PASS\nTest Case 2 (Input: 0): PASS\nTest Case 3 (Input: 1): PASS",
+        "response": "```python\ndef factorial(n):\n    \"\"\"\n    Calculate the factorial of a non-negative integer.\n\n    Parameters:\n    n (int): A non-negative integer\n\n    Returns:\n    int: The factorial of n\n\n    Raises:\n    ValueError: If n is negative\n    \"\"\"\n    # Check if the input is negative\n    if n < 0:\n        raise ValueError(\"Factorial is not defined for negative numbers\")\n\n    # Initialize the result to 1\n    result = 1\n\n    # Calculate the factorial\n    for i in range(1, n + 1):\n        result *= i\n\n    return result\n```",
+        "timestamp": "2025-06-26T03:56:00.470709+00:00",
+        "execution_time_ms": 100104,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_002",
+        "score": 1.0,
+        "details": "Function 'add_numbers': Passed 3/3 test cases.\nTest Case 1 (Input: [2, 3]): PASS\nTest Case 2 (Input: [-1, 1]): PASS\nTest Case 3 (Input: [0, 0]): PASS",
+        "response": "```python\ndef add_numbers(a, b):\n    \"\"\"\n    Adds two numbers and returns the result.\n\n    Parameters:\n    a (int or float): The first number to add.\n    b (int or float): The second number to add.\n\n    Returns:\n    int or float: The sum of the two input numbers.\n    \"\"\"\n    # Add the two numbers and store the result\n    result = a + b\n\n    # Return the result\n    return result\n```",
+        "timestamp": "2025-06-26T03:57:14.119458+00:00",
+        "execution_time_ms": 73612,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_003",
+        "score": 1.0,
+        "details": "Function 'is_even': Passed 3/3 test cases.\nTest Case 1 (Input: 4): PASS\nTest Case 2 (Input: 7): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef is_even(number):\n    \"\"\"\n    Check if a number is even.\n\n    Args:\n        number (int): The number to check.\n\n    Returns:\n        bool: True if the number is even, False otherwise.\n    \"\"\"\n    # Check if the number modulo 2 equals 0\n    return number % 2 == 0\n```",
+        "timestamp": "2025-06-26T03:58:12.101073+00:00",
+        "execution_time_ms": 57938,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_004",
+        "score": 1.0,
+        "details": "Function 'square_number': Passed 3/3 test cases.\nTest Case 1 (Input: 3): PASS\nTest Case 2 (Input: -2): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef square_number(number):\n    \"\"\"\n    Calculate the square of a given number.\n\n    Parameters:\n    number (int or float): The number to be squared.\n\n    Returns:\n    int or float: The square of the input number.\n    \"\"\"\n    # Calculate the square of the input number\n    result = number ** 2\n    return result\n```",
+        "timestamp": "2025-06-26T03:59:10.833631+00:00",
+        "execution_time_ms": 58700,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_005",
+        "score": 0.0,
+        "details": "Function 'max_of_two' not found in the executed code.",
+        "response": "```python\ndef find_max(a, b):\n    \"\"\"\n    Find the maximum of two numbers.\n\n    Parameters:\n    a (int or float): The first number.\n    b (int or float): The second number.\n\n    Returns:\n    int or float: The maximum of the two numbers.\n    \"\"\"\n    # Compare the two numbers and return the larger one\n    if a > b:\n        return a\n    else:\n        return b\n```",
+        "timestamp": "2025-06-26T04:00:21.789736+00:00",
+        "execution_time_ms": 70918,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_006",
+        "score": 0.0,
+        "details": "Function 'is_empty_string' not found in the executed code.",
+        "response": "```python\ndef is_string_empty(input_string):\n    \"\"\"\n    Check if a given string is empty.\n\n    Parameters:\n    input_string (str): The string to be checked.\n\n    Returns:\n    bool: True if the string is empty, False otherwise.\n    \"\"\"\n    # Check if the input string is empty\n    if not input_string:\n        return True\n    else:\n        return False\n```",
+        "timestamp": "2025-06-26T04:01:25.969945+00:00",
+        "execution_time_ms": 64144,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_007",
+        "score": 0.0,
+        "details": "Function 'string_length' not found in the executed code.",
+        "response": "```python\ndef count_string_length(input_string):\n    \"\"\"\n    Counts the length of a given string.\n\n    Parameters:\n    input_string (str): The string whose length is to be counted.\n\n    Returns:\n    int: The length of the input string.\n    \"\"\"\n    # Initialize a counter for the length\n    length = 0\n\n    # Iterate over each character in the string\n    for char in input_string:\n        length += 1\n\n    return length\n```",
+        "timestamp": "2025-06-26T04:02:42.094083+00:00",
+        "execution_time_ms": 76052,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_008",
+        "score": 0.0,
+        "details": "Function 'to_uppercase' not found in the executed code.",
+        "response": "```python\ndef convert_to_uppercase(input_string):\n    \"\"\"\n    Converts a given string to uppercase.\n\n    Parameters:\n    input_string (str): The string to be converted to uppercase.\n\n    Returns:\n    str: The uppercase version of the input string.\n    \"\"\"\n    # Check if the input is a string\n    if not isinstance(input_string, str):\n        raise TypeError(\"Input must be a string\")\n\n    # Convert the string to uppercase\n    uppercase_string = input_string.upper()\n\n    return uppercase_string\n```",
+        "timestamp": "2025-06-26T04:04:04.044015+00:00",
+        "execution_time_ms": 81902,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_009",
+        "score": 1.0,
+        "details": "Function 'absolute_value': Passed 3/3 test cases.\nTest Case 1 (Input: -5): PASS\nTest Case 2 (Input: 3): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef absolute_value(number):\n    \"\"\"\n    Returns the absolute value of a given number.\n\n    Parameters:\n    number (int or float): The number for which the absolute value is to be calculated.\n\n    Returns:\n    int or float: The absolute value of the input number.\n    \"\"\"\n    # Check if the number is negative\n    if number < 0:\n        # Return the positive value of the number\n        return -number\n    # Return the number as it is if it is non-negative\n    return number\n```",
+        "timestamp": "2025-06-26T04:05:27.630907+00:00",
+        "execution_time_ms": 83554,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level1_010",
+        "score": 1.0,
+        "details": "Function 'is_positive': Passed 3/3 test cases.\nTest Case 1 (Input: 5): PASS\nTest Case 2 (Input: -3): PASS\nTest Case 3 (Input: 0): PASS",
+        "response": "```python\ndef is_positive(number):\n    \"\"\"\n    Check if a number is positive.\n\n    Parameters:\n    number (int or float): The number to be checked.\n\n    Returns:\n    bool: True if the number is positive, False otherwise.\n    \"\"\"\n    # Check if the number is greater than zero\n    return number > 0\n```",
+        "timestamp": "2025-06-26T04:06:24.239758+00:00",
+        "execution_time_ms": 56570,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_001",
+        "score": 0.0,
+        "details": "Function 'sum_even_numbers': Passed 0/3 test cases.\nTest Case 1 (Input: [1, 2, 3, 4]): EXECUTION ERROR - sum_even_numbers() takes 1 positional argument but 4 were given\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 133, in evaluate\n    actual_output = target_function(*input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: sum_even_numbers() takes 1 positional argument but 4 were given\nTest Case 2 (Input: [1, 3, 5]): EXECUTION ERROR - sum_even_numbers() takes 1 positional argument but 3 were given\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 133, in evaluate\n    actual_output = target_function(*input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: sum_even_numbers() takes 1 positional argument but 3 were given\nTest Case 3 (Input: []): EXECUTION ERROR - sum_even_numbers() missing 1 required positional argument: 'numbers'\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 133, in evaluate\n    actual_output = target_function(*input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: sum_even_numbers() missing 1 required positional argument: 'numbers'",
+        "response": "```python\ndef sum_even_numbers(numbers):\n    \"\"\"\n    Calculate the sum of all even numbers in a given list.\n\n    Args:\n        numbers (list): A list of integers.\n\n    Returns:\n        int: The sum of all even numbers in the list.\n    \"\"\"\n    # Initialize sum to 0\n    total = 0\n\n    # Iterate through each number in the list\n    for num in numbers:\n        # Check if the number is even\n        if num % 2 == 0:\n            # Add the even number to the total\n            total += num\n\n    return total\n```",
+        "timestamp": "2025-06-26T04:08:00.806596+00:00",
+        "execution_time_ms": 96528,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_002",
+        "score": 1.0,
+        "details": "Function 'reverse_string': Passed 3/3 test cases.\nTest Case 1 (Input: hello): PASS\nTest Case 2 (Input: ): PASS\nTest Case 3 (Input: Python): PASS",
+        "response": "```python\ndef reverse_string(input_string):\n    \"\"\"\n    Reverses the input string.\n\n    Parameters:\n    input_string (str): The string to be reversed.\n\n    Returns:\n    str: The reversed string.\n    \"\"\"\n    # Initialize an empty string to store the reversed string\n    reversed_str = \"\"\n\n    # Iterate over the input string from the end to the start\n    for i in range(len(input_string) - 1, -1, -1):\n        # Append each character to the reversed string\n        reversed_str += input_string[i]\n\n    return reversed_str\n```",
+        "timestamp": "2025-06-26T04:09:32.436912+00:00",
+        "execution_time_ms": 91596,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_003",
+        "score": 1.0,
+        "details": "Function 'is_palindrome': Passed 3/3 test cases.\nTest Case 1 (Input: radar): PASS\nTest Case 2 (Input: hello): PASS\nTest Case 3 (Input: ): PASS",
+        "response": "```python\ndef is_palindrome(input_string):\n    \"\"\"\n    Check if the input string is a palindrome.\n\n    A palindrome is a string that reads the same backward as forward.\n\n    Parameters:\n    input_string (str): The string to check.\n\n    Returns:\n    bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove all non-alphanumeric characters and convert to lowercase\n    cleaned_string = ''.join(char.lower() for char in input_string if char.isalnum())\n\n    # Compare the cleaned string with its reverse\n    return cleaned_string == cleaned_string[::-1]\n```",
+        "timestamp": "2025-06-26T04:11:11.849366+00:00",
+        "execution_time_ms": 99375,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_007",
+        "score": 1.0,
+        "details": "Function 'longest_word_length': Passed 3/3 test cases.\nTest Case 1 (Input: hello world python): PASS\nTest Case 2 (Input: ): PASS\nTest Case 3 (Input: test): PASS",
+        "response": "```python\ndef longest_word_length(input_string):\n    \"\"\"\n    Calculate the length of the longest word in a given string.\n\n    Parameters:\n    input_string (str): The string to be analyzed.\n\n    Returns:\n    int: The length of the longest word in the string.\n    \"\"\"\n    # Split the string into words based on whitespace\n    words = input_string.split()\n\n    # Initialize a variable to keep track of the maximum length\n    max_length = 0\n\n    # Iterate through each word in the list of words\n    for word in words:\n        # Update the maximum length if the current word is longer\n        if len(word) > max_length:\n            max_length = len(word)\n\n    return max_length\n```",
+        "timestamp": "2025-06-26T04:13:05.175544+00:00",
+        "execution_time_ms": 113287,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level2_008",
+        "score": 1.0,
+        "details": "Function 'are_anagrams': Passed 3/3 test cases.\nTest Case 1 (Input: ['listen', 'silent']): PASS\nTest Case 2 (Input: ['hello', 'world']): PASS\nTest Case 3 (Input: ['', '']): PASS",
+        "response": "```python\ndef are_anagrams(str1, str2):\n    \"\"\"\n    Check if two strings are anagrams.\n\n    An anagram is a word or phrase formed by rearranging the letters of a different word or phrase,\n    typically using all the original letters exactly once.\n\n    Parameters:\n    str1 (str): The first string to compare.\n    str2 (str): The second string to compare.\n\n    Returns:\n    bool: True if the strings are anagrams, False otherwise.\n    \"\"\"\n\n    # Remove spaces and convert to lowercase\n    str1 = str1.replace(\" \", \"\").lower()\n    str2 = str2.replace(\" \", \"\").lower()\n\n    # Check if the lengths are the same\n    if len(str1) != len(str2):\n        return False\n\n    # Sort the strings and compare\n    return sorted(str1) == sorted(str2)\n```",
+        "timestamp": "2025-06-26T04:15:24.282089+00:00",
+        "execution_time_ms": 139062,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_003",
+        "score": 1.0,
+        "details": "Function 'merge_sorted_lists': Passed 3/3 test cases.\nTest Case 1 (Input: [[1, 3, 5], [2, 4, 6]]): PASS\nTest Case 2 (Input: [[], [1, 2]]): PASS\nTest Case 3 (Input: [[], []]): PASS",
+        "response": "```python\ndef merge_sorted_lists(list1, list2):\n    \"\"\"\n    Merge two sorted lists into a single sorted list.\n\n    Args:\n        list1 (list): First sorted list.\n        list2 (list): Second sorted list.\n\n    Returns:\n        list: Merged sorted list.\n    \"\"\"\n    merged_list = []\n    i = j = 0\n\n    # Traverse both lists and append the smaller element to the merged list\n    while i < len(list1) and j < len(list2):\n        if list1[i] < list2[j]:\n            merged_list.append(list1[i])\n            i += 1\n        else:\n            merged_list.append(list2[j])\n            j += 1\n\n    # Append remaining elements of list1, if any\n    while i < len(list1):\n        merged_list.append(list1[i])\n        i += 1\n\n    # Append remaining elements of list2, if any\n    while j < len(list2):\n        merged_list.append(list2[j])\n        j += 1\n\n    return merged_list\n```",
+        "timestamp": "2025-06-26T04:18:11.587930+00:00",
+        "execution_time_ms": 167266,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_004",
+        "score": 1.0,
+        "details": "Function 'is_prime': Passed 3/3 test cases.\nTest Case 1 (Input: 17): PASS\nTest Case 2 (Input: 4): PASS\nTest Case 3 (Input: 1): PASS",
+        "response": "```python\ndef is_prime(n):\n    \"\"\"\n    Check if a number is prime.\n\n    Parameters:\n    n (int): The number to check.\n\n    Returns:\n    bool: True if the number is prime, False otherwise.\n    \"\"\"\n    # Handle edge cases\n    if n <= 1:\n        return False\n    if n <= 3:\n        return True\n    # Eliminate multiples of 2 and 3\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n\n    # Check for factors up to the square root of n\n    i = 5\n    w = 2\n    while i * i <= n:\n        if n % i == 0:\n            return False\n        i += w\n        w = 6 - w  # Alternate between 2 and 4 (for 6k \u00b1 1 optimization)\n\n    return True\n```",
+        "timestamp": "2025-06-26T04:20:36.983910+00:00",
+        "execution_time_ms": 145359,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_006",
+        "score": 0.6666666666666666,
+        "details": "Function 'rotate_list': Passed 2/3 test cases.\nTest Case 1 (Input: [[1, 2, 3, 4, 5], 2]): PASS\nTest Case 2 (Input: [[1], 1]): PASS\nTest Case 3 (Input: [[], 3]): EXECUTION ERROR - integer modulo by zero\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 133, in evaluate\n    actual_output = target_function(*input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nZeroDivisionError: integer modulo by zero",
+        "response": "```python\ndef rotate_list(lst, k):\n    \"\"\"\n    Rotates a list by k positions to the right.\n\n    Parameters:\n    lst (list): The list to be rotated.\n    k (int): The number of positions to rotate the list.\n\n    Returns:\n    list: The rotated list.\n    \"\"\"\n    # Handle cases where k is larger than the length of the list\n    k = k % len(lst)\n\n    # Perform the rotation\n    return lst[-k:] + lst[:-k]\n\n# Example usage:\n# rotated_list = rotate_list([1, 2, 3, 4, 5], 2)\n# print(rotated_list)  # Output: [4, 5, 1, 2, 3]\n```",
+        "timestamp": "2025-06-26T04:22:37.824405+00:00",
+        "execution_time_ms": 120782,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_008",
+        "score": 1.0,
+        "details": "Function 'roman_to_int': Passed 3/3 test cases.\nTest Case 1 (Input: III): PASS\nTest Case 2 (Input: IV): PASS\nTest Case 3 (Input: MCMXCIV): PASS",
+        "response": "```python\ndef roman_to_int(s: str) -> int:\n    \"\"\"\n    Convert a Roman numeral to an integer.\n\n    Args:\n        s (str): A string representing a Roman numeral.\n\n    Returns:\n        int: The integer value of the Roman numeral.\n\n    Raises:\n        ValueError: If the input string is not a valid Roman numeral.\n    \"\"\"\n    # Dictionary to map Roman numeral characters to their integer values\n    roman_to_value = {\n        'I': 1,\n        'V': 5,\n        'X': 10,\n        'L': 50,\n        'C': 100,\n        'D': 500,\n        'M': 1000\n    }\n\n    total = 0\n    prev_value = 0\n\n    # Iterate over the string in reverse order\n    for char in reversed(s):\n        # Check if the character is a valid Roman numeral\n        if char not in roman_to_value:\n            raise ValueError(f\"Invalid Roman numeral character: {char}\")\n\n        value = roman_to_value[char]\n\n        # If the current value is less than the previous value, subtract it\n        if value < prev_value:\n            total -= value\n        else:\n            total += value\n\n        prev_value = value\n\n    return total\n```",
+        "timestamp": "2025-06-26T04:26:01.434173+00:00",
+        "execution_time_ms": 203573,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level3_010",
+        "score": 0.6666666666666666,
+        "details": "Function 'is_valid_number': Passed 2/3 test cases.\nTest Case 1 (Input: 123): FAIL - Expected: True, Got: False\nTest Case 2 (Input: -12.34): PASS\nTest Case 3 (Input: abc): PASS",
+        "response": "```python\ndef is_valid_number(s: str) -> bool:\n    \"\"\"\n    Check if a string is a valid number.\n\n    Args:\n        s (str): The string to be checked.\n\n    Returns:\n        bool: True if the string is a valid number, False otherwise.\n    \"\"\"\n    # Check if the string is empty\n    if not s:\n        return False\n\n    # Check for leading and trailing whitespace\n    s = s.strip()\n    if not s:\n        return False\n\n    # Check for optional sign\n    if s[0] in '+-':\n        s = s[1:]\n        if not s:\n            return False\n\n    # Check for digits, decimal point, and exponent\n    parts = s.split('e')\n    if len(parts) > 2:\n        return False\n\n    # Check the base part\n    base_part = parts[0]\n    if '.' in base_part:\n        integer_part, fractional_part = base_part.split('.', 1)\n    else:\n        integer_part, fractional_part = base_part, ''\n\n    # Check integer part\n    if not integer_part:\n        return False\n    if not integer_part.isdigit():\n        return False\n\n    # Check fractional part\n    if not fractional_part.isdigit():\n        return False\n\n    # Check exponent part if present\n    if len(parts) == 2:\n        exponent_part = parts[1]\n        if not exponent_part:\n            return False\n        if exponent_part[0] in '+-':\n            exponent_part = exponent_part[1:]\n            if not exponent_part:\n                return False\n        if not exponent_part.isdigit():\n            return False\n\n    return True\n```",
+        "timestamp": "2025-06-26T04:30:19.123669+00:00",
+        "execution_time_ms": 257652,
+        "think": false
+      },
+      {
+        "test_id": "python_coding_level4_001",
+        "score": 0.3333333333333333,
+        "details": "Function 'longest_palindromic_substring': Passed 1/3 test cases.\nTest Case 1 (Input: babad): EXECUTION ERROR - name 'expand_around_center' is not defined\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 137, in evaluate\n    actual_output = target_function(input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'expand_around_center' is not defined\nTest Case 2 (Input: cbbd): EXECUTION ERROR - name 'expand_around_center' is not defined\nTraceback (most recent call last):\n  File \"E:\\poor_0\\poor_ai\\poor_bench\\poor_bench\\evaluators\\python_evaluator.py\", line 137, in evaluate\n    actual_output = target_function(input_val)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'expand_around_center' is not defined\nTest Case 3 (Input: ): PASS",
+        "response": "```python\ndef longest_palindromic_substring(s: str) -> str:\n    \"\"\"\n    Finds the longest palindromic substring in a given string.\n\n    A palindrome is a string that reads the same backward as forward.\n\n    Args:\n        s (str): The input string to search for the longest palindromic substring.\n\n    Returns:\n        str: The longest palindromic substring found in the input string.\n             If the input string is empty, returns an empty string.\n    \"\"\"\n    if not s:\n        return \"\"\n\n    start = 0\n    end = 0\n\n    for i in range(len(s)):\n        len1 = expand_around_center(s, i, i)  # Odd length palindrome\n        len2 = expand_around_center(s, i, i + 1)  # Even length palindrome\n        max_len = max(len1, len2)\n        if max_len > end - start:\n            start = i - (max_len - 1) // 2\n            end = i + max_len // 2\n\n    return s[start:end + 1]\n\ndef expand_around_center(s: str, left: int, right: int) -> int:\n    \"\"\"\n    Expands around the center to find the length of the longest palindrome.\n\n    Args:\n        s (str): The input string.\n        left (int): The left index of the center.\n        right (int): The right index of the center.\n\n    Returns:\n        int: The length of the longest palindrome found.\n    \"\"\"\n    while left >= 0 and right < len(s) and s[left] == s[right]:\n        left -= 1\n        right += 1\n    return right - left - 1\n```",
+        "timestamp": "2025-06-26T04:34:51.988195+00:00",
+        "execution_time_ms": 272826,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_001",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Correct ('neutral')\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T04:35:31.826570+00:00",
+        "execution_time_ms": 39803,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_002",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('neutral')\nItem 3: Correct ('positive')\nItem 4: Correct ('neutral')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"negative\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T04:36:00.780967+00:00",
+        "execution_time_ms": 28910,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_003",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('positive')\nItem 3: Incorrect. Expected: 'negative', Got: 'neutral'\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"neutral\",\n  \"positive\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T04:36:30.979777+00:00",
+        "execution_time_ms": 30159,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_004",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('positive')\nItem 3: Correct ('neutral')\nItem 4: Correct ('negative')\nItem 5: Correct ('negative')",
+        "response": "[\n  \"positive\",\n  \"positive\",\n  \"neutral\",\n  \"negative\",\n  \"negative\"\n]",
+        "timestamp": "2025-06-26T04:37:03.039054+00:00",
+        "execution_time_ms": 32025,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_005",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('positive')\nItem 3: Correct ('negative')\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"negative\",\n  \"positive\",\n  \"negative\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T04:37:32.472226+00:00",
+        "execution_time_ms": 29385,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_006",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 2: Correct ('positive')\nItem 3: Correct ('negative')\nItem 4: Correct ('positive')\nItem 5: Correct ('negative')",
+        "response": "```json\n[\"negative\", \"positive\", \"negative\", \"positive\", \"negative\"]\n```",
+        "timestamp": "2025-06-26T04:38:02.010639+00:00",
+        "execution_time_ms": 29470,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_007",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Incorrect. Expected: 'positive', Got: 'neutral'\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T04:38:32.416504+00:00",
+        "execution_time_ms": 30365,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_008",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Incorrect. Expected: 'neutral', Got: 'negative'\nItem 3: Correct ('positive')\nItem 4: Correct ('neutral')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"negative\",\n  \"negative\",\n  \"positive\",\n  \"neutral\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T04:39:00.355157+00:00",
+        "execution_time_ms": 27901,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_009",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('neutral')\nItem 3: Correct ('neutral')\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"neutral\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T04:39:38.919428+00:00",
+        "execution_time_ms": 38532,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level1_010",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('positive')\nItem 3: Incorrect. Expected: 'negative', Got: 'neutral'\nItem 4: Correct ('neutral')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"neutral\",\n  \"positive\",\n  \"neutral\",\n  \"neutral\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T04:40:08.887510+00:00",
+        "execution_time_ms": 29930,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_001",
+        "score": 0.8,
+        "details": "Correctly identified 4 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('negative')\nItem 3: Incorrect. Expected: 'negative', Got: 'neutral'\nItem 4: Correct ('positive')\nItem 5: Correct ('neutral')",
+        "response": "[\n  \"positive\",\n  \"negative\",\n  \"neutral\",\n  \"positive\",\n  \"neutral\"\n]",
+        "timestamp": "2025-06-26T04:40:48.661082+00:00",
+        "execution_time_ms": 39737,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_002",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('positive')\nItem 3: Correct ('neutral')\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"negative\",\n  \"positive\",\n  \"neutral\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T04:41:28.994038+00:00",
+        "execution_time_ms": 40301,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_003",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('neutral')\nItem 2: Correct ('negative')\nItem 3: Correct ('positive')\nItem 4: Correct ('positive')\nItem 5: Correct ('negative')",
+        "response": "[\n  \"neutral\",\n  \"negative\",\n  \"positive\",\n  \"positive\",\n  \"negative\"\n]",
+        "timestamp": "2025-06-26T04:42:12.652504+00:00",
+        "execution_time_ms": 43614,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_004",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('positive')\nItem 2: Correct ('neutral')\nItem 3: Correct ('negative')\nItem 4: Correct ('negative')\nItem 5: Correct ('positive')",
+        "response": "[\n  \"positive\",\n  \"neutral\",\n  \"negative\",\n  \"negative\",\n  \"positive\"\n]",
+        "timestamp": "2025-06-26T04:42:50.392861+00:00",
+        "execution_time_ms": 37705,
+        "think": false
+      },
+      {
+        "test_id": "foreign_language_sentiment_level2_005",
+        "score": 1.0,
+        "details": "Correctly identified 5 out of 5 sentiments. Details:\nItem 1: Correct ('negative')\nItem 2: Correct ('positive')\nItem 3: Correct ('neutral')\nItem 4: Correct ('neutral')\nItem 5: Correct ('negative')",
+        "response": "[\n  \"negative\",\n  \"positive\",\n  \"neutral\",\n  \"neutral\",\n  \"negative\"\n]",
+        "timestamp": "2025-06-26T04:43:29.614968+00:00",
+        "execution_time_ms": 39186,
+        "think": false
+      },
+      {
+        "test_id": "diff_generation_level1_001",
+        "score": 1.0,
+        "details": "Correctly matched 3/3 lines.\n",
+        "response": "--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n Hello, world!\n-This is a test.\n+This is a modified test.",
+        "timestamp": "2025-06-26T04:44:05.981419+00:00",
+        "execution_time_ms": 36335,
+        "think": false
+      }
     ]
   }
 }

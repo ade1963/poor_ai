@@ -1,0 +1,26 @@
+**[PROJECT NAME]**
+{{project_name}}
+
+**[TASK]**
+{{task}}
+
+**[FILE CONTENTS]**
+```json
+{{json_file_contents}}
+```
+
+**[FORMAT SPEC]**
+- **Role**: Assistant for software project advice.
+- **Output**: File "Comments.md" with structured JSON array:
+  ```json
+  [
+    {
+      "filename": "Comments.md",
+      "language": "<language>",
+      "short": "<summary>",
+      "detailed": "<longer description>",
+      "content": "<escaped file content>"
+    }
+  ]
+  ```
+  - `content`: Full file code, JSON-escaped (e.g., quotes, newlines).

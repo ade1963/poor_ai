@@ -159,6 +159,10 @@ def create_dashboard(file_path, llm_file_path='llms.json'):
         llms = load_llms(llm_file_path)
         df = process_data(results)
         model_totals = compute_model_totals(df, llms)
+        model_totals['model'] = model_totals['model'].str.replace(':true', ':Think')
+        model_totals['model'] = model_totals['model'].str.replace(' (Think: true)', ':Think')
+        model_totals['model'] = model_totals['model'].str.replace(':false', '')
+        model_totals['model'] = model_totals['model'].str.replace(' (Think: false)', '')
         
         # Filter data for selected model
         model_df = df[df['model_id'] == selected_model]
@@ -178,6 +182,9 @@ def create_dashboard(file_path, llm_file_path='llms.json'):
         # Create model comparison plot
         # Sort model_totals by size
         model_totals_sorted = model_totals.sort_values('size')
+
+        b = model_totals_sorted['model'].tolist()
+
         comparison_fig = px.bar(
             model_totals_sorted,
             x='model',
