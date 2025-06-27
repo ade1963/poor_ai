@@ -3,7 +3,7 @@
     {
       "provider": "ollama",
       "name": "gemma3:1b-it-qat", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 1.0, 
       "parameters": {
@@ -12,7 +12,7 @@
     {
       "provider": "ollama",
       "name": "granite3.3:2b", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 1.5, 
       "parameters": {
@@ -21,7 +21,7 @@
     {
       "provider": "ollama",
       "name": "qwen3:1.7b-fp16", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 4.1, 
       "parameters": {
@@ -31,7 +31,7 @@
     {
       "provider": "ollama",
       "name": "qwen3:1.7b-fp16", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 4.1, 
       "parameters": {
@@ -41,7 +41,7 @@
     {
       "provider": "ollama",
       "name": "granite3.3:8b", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 4.9, 
       "parameters": {
@@ -50,7 +50,7 @@
     {
       "provider": "ollama",
       "name": "magistral:24b-small-2506-q8_0", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 25.0, 
       "parameters": {
@@ -60,7 +60,7 @@
     {
       "provider": "ollama",
       "name": "magistral:24b-small-2506-q4_K_M", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 14.0, 
       "parameters": {
@@ -70,7 +70,7 @@
     {
       "provider": "ollama",
       "name": "magistral:24b-small-2506-q4_K_M", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 14.0, 
       "parameters": {
@@ -80,7 +80,7 @@
     {
       "provider": "ollama",
       "name": "deepseek-r1:8b-0528-qwen3-fp16", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 16.0, 
       "parameters": {
@@ -91,7 +91,7 @@
     {
       "provider": "ollama",
       "name": "deepseek-r1:8b-0528-qwen3-fp16", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 16.0, 
       "parameters": {
@@ -102,7 +102,7 @@
     {
       "provider": "ollama",
       "name": "magistral:24b-small-2506-q8_0", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 25.0, 
       "parameters": {
@@ -112,7 +112,7 @@
     {
       "provider": "ollama",
       "name": "devstral:24b-small-2505-q4_K_M", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 14.0, 
       "parameters": {
@@ -122,7 +122,7 @@
     {
       "provider": "ollama",
       "name": "gemma3:12b-it-qat", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 8.9, 
       "parameters": {
@@ -132,7 +132,7 @@
     {
       "provider": "ollama",
       "name": "qwen3:8b-fp16", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 16.0, 
       "parameters": {
@@ -142,9 +142,69 @@
     {
       "provider": "ollama",
       "name": "granite3.3:8b", 
-      "endpoint": "http://46.29.236.116:8183",
+      "endpoint": "http://127.0.0.1:11434",
       "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
       "size": 4.9, 
+      "parameters": {
+        "think": false
+      }
+    },
+    {
+      "provider": "ollama",
+      "name": "mistral-small3.2:24b-instruct-2506-q4_K_M", 
+      "endpoint": "http://127.0.0.1:11434",
+      "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
+      "size": 15.0, 
+      "parameters": {
+        "think": false
+      }
+    },
+    {
+      "provider": "ollama",
+      "name": "mistral-small3.2:24b-instruct-2506-q8_0", 
+      "endpoint": "http://127.0.0.1:11434",
+      "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
+      "size": 25.0, 
+      "parameters": {
+        "think": false
+      }
+    },
+    {
+      "provider": "ollama",
+      "name": "gemma3n:e2b-it-q4_K_M", 
+      "endpoint": "http://127.0.0.1:11434",
+      "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
+      "size": 5.6, 
+      "parameters": {
+        "think": false
+      }
+    },
+    {
+      "provider": "ollama",
+      "name": "gemma3n:e2b-it-q8_0", 
+      "endpoint": "http://127.0.0.1:11434",
+      "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
+      "size": 5.6, 
+      "parameters": {
+        "think": false
+      }
+    },
+    {
+      "provider": "ollama",
+      "name": "gemma3n:e4b-it-fp16", 
+      "endpoint": "http://127.0.0.1:11434",
+      "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
+      "size": 13.0, 
+      "parameters": {
+        "think": false
+      }
+    },
+    {
+      "provider": "ollama",
+      "name": "deepseek-r1:1.5b-qwen-distill-fp16", 
+      "endpoint": "http://127.0.0.1:11434",
+      "base_system_prompt": "You are an AI for structured tasks. Return responses in the exact format requested. Be concise and accurate, with no extra text.",
+      "size": 3.6, 
       "parameters": {
         "think": false
       }
