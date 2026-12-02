@@ -17,3 +17,9 @@ logs/
 # Virtual environment
 venv/
 .env
+
+# Local generation and Aider artifacts
+/out/
+/.aider.chat.history.md
+/.aider.input.history
+/.aider.tags.cache.v4/
